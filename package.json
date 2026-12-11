@@ -73,7 +73,7 @@
     "postcss": "^8.5.25",
     "prettier": "^3.9.6",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "shadcn": "^4.23.0",
+    "shadcn": "^4.24.1",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.4",
     "typescript": "^6.0.3",
